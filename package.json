@@ -1,0 +1,31 @@
+{
+  "name": "freight-agent",
+  "version": "1.0.0",
+  "description": "An AI agent that triages freight delivery exceptions and decides the remedy",
+  "main": "index.js",
+  "scripts": {
+    "agent": "tsx src/run.ts",
+    "eval": "tsx src/eval.ts",
+    "ui": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai-agent",
+    "logistics",
+    "freight",
+    "claude",
+    "typescript"
+  ],
+  "author": "Ralph Javen Beso",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.112.1",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
